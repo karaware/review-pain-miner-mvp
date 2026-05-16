@@ -1,0 +1,19 @@
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+.pycache/
+*.py[cod]
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime outputs
+tmp/
+reviews_filtered.csv
+
+# Editor / OS local files
+.vscode/
