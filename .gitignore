@@ -17,3 +17,4 @@ reviews_filtered.csv
 
 # Editor / OS local files
 .vscode/
+*.code-workspace
